@@ -1,6 +1,3 @@
--- By @Games1799 or @Roblox_free_ugc_2025 in Telegram
--- https://t.me/Games1799
--- https://t.me/Roblox_free_ugc_2026
 
 local cloneref = cloneref or clone_ref or clonereference or clone_reference or (cache and cache.cloneref) or function(a) -- Fake cloneref 
    return a
