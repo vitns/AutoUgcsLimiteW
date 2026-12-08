@@ -111,14 +111,6 @@ Section:CreateButton("Декс", function()
    end
 end)
 
-Section:CreateButton("Декс++", function()
-   if CopyJustScripts then
-      setclipboard('loadstring(game:HttpGet("https://github.com/AZYsGithub/DexPlusPlus/releases/latest/download/out.lua"))()')
-   else
-      loadstring(game:HttpGet("https://github.com/AZYsGithub/DexPlusPlus/releases/latest/download/out.lua"))()
-   end
-end)
-
 Section:CreateButton("Вуверн", function()
    if CopyJustScripts then
       setclipboard('loadstring(game:HttpGet("https://raw.githubusercontent.com/Games1799/Scripts/refs/heads/main/Wevorn.lua"))()')
