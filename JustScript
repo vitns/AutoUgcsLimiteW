@@ -113,9 +113,9 @@ end)
 
 Section:CreateButton("Вуверн", function()
    if CopyJustScripts then
-      setclipboard('loadstring(game:HttpGet("https://raw.githubusercontent.com/Games1799/Scripts/refs/heads/main/Wevorn.lua"))()')
+      setclipboard('loadstring(game:HttpGet("https://raw.githubusercontent.com/vitns/AutoUgcsLimiteW/refs/heads/main/WYVERN"))()')
    else
-      loadstring(game:HttpGet("https://raw.githubusercontent.com/Games1799/Scripts/refs/heads/main/Wevorn.lua"))()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/vitns/AutoUgcsLimiteW/refs/heads/main/WYVERN"))()
    end
 end)
 
