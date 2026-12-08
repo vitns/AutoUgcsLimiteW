@@ -83,7 +83,7 @@ if not Library then
    end)
 end
 
-local Window = Library:NewWindow("Just script v2.5 ❄️")
+local Window = Library:NewWindow("Just script")
 local Section = Window:NewSection("Полезные скрипты")
 
 local CopyJustScripts = false
