@@ -31,7 +31,7 @@ end)
 
 if not Lubary then
    pcall(function()
-    Lubary = loadstring(game.HttpGet(game, "https://raw.githubusercontent.com/Games1799/Scripts/refs/heads/main/Libary/Wizard.lua"))()
+    Lubary = loadstring(game.HttpGet(game, "https://raw.githubusercontent.com/vitns/AutoUgcsLimiteW/refs/heads/main/Wizard"))()
    end)
 end
 
@@ -41,7 +41,7 @@ end
 local Cache = CreateGUID()
 
 if Lubary then
-   local Window = Lubary.NewWindow(Lubary, "UGC Sniper | Games1799")
+   local Window = Lubary.NewWindow(Lubary, "Ugc Sniper")
    if Window then
       local Section = Window.NewSection(Window, "Sniper")
       if Section then
