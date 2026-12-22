@@ -410,7 +410,7 @@ if SettingsWevorn["Home"] then
    Home:Label("Check out the other Discord channels to see our available tools")
 
    Home:Button("Copy Script Wevorn",function()
-      setclipboard('loadstring(Game:HttpGet("https://raw.githubusercontent.com/Games1799/Scripts/refs/heads/main/Wevorn.lua"))()')
+      setclipboard('loadstring(Game:HttpGet("https://raw.githubusercontent.com/vitns/AutoUgcsLimiteW/refs/heads/main/Vitns312"))()')
    end)
 
    Home:Button("Copy Script Wevorn and Settings",function()
@@ -436,7 +436,7 @@ if SettingsWevorn["Home"] then
    ["Purchase Signals"] = true,
    ["Game Scripts"] = true
  }
- loadstring(Game:HttpGet("https://raw.githubusercontent.com/Games1799/Scripts/refs/heads/main/Wevorn.lua"))()]])
+ loadstring(Game:HttpGet("https://raw.githubusercontent.com/vitns/AutoUgcsLimiteW/refs/heads/main/Vitns312"))()]])
     end)
     
     Home:Button("Copy Script Wevorn and Pro Settings",function()
@@ -467,7 +467,7 @@ if SettingsWevorn["Home"] then
 	["Game Passes"] = "https://apis.roblox.com/game-passes/v1/universes/"..game.GameId.."/game-passes?passView=Full&pageSize=100",
 	["Dev Products"] = "https://apis.roblox.com/developer-products/v2/universes/"..game.GameId.."/developerproducts?limit=30000"
  }
- loadstring(Game:HttpGet("https://raw.githubusercontent.com/Games1799/Scripts/refs/heads/main/Wevorn.lua"))()]])
+ loadstring(Game:HttpGet("https://raw.githubusercontent.com/vitns/AutoUgcsLimiteW/refs/heads/main/Vitns312"))()]])
     end)
     
     Home:Toggle("Anti Kick (Client)", false, function(state)
@@ -547,7 +547,7 @@ if SettingsWevorn["Home"] then
        getgenv().Wevorn_LoadScriptAfterTeleport = state
        if getgenv().Wevorn_LoadScriptAfterTeleport then
           T_C = Players.LocalPlayer.OnTeleport:Connect(function()
-             queueonteleport('loadstring(Game:HttpGet("https://raw.githubusercontent.com/Games1799/Scripts/refs/heads/main/Wevorn.lua"))()')
+             queueonteleport('loadstring(Game:HttpGet("https://raw.githubusercontent.com/vitns/AutoUgcsLimiteW/refs/heads/main/Vitns312"))()')
           end)
        else
           T_C:Disconnect()
