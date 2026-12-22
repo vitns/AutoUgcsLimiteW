@@ -367,13 +367,6 @@ pcall(function()
    end
 end)
 
-local discord 
-if not getgenv().Wevorn_LibCache then
-   discord = loadstring(game:HttpGet("https://raw.githubusercontent.com/vitns/AutoUgcsLimiteW/refs/heads/main/Discord"))()
-   getgenv().Wevorn_LibCache = discord 
-else
-   discord = getgenv().Wevorn_LibCache
-end
 
 local win = discord:Window("Wevorn v1.9.6 [ScriptHub v11] [Last Update: 01.10.2026] [Day | Month | Year]")
 local serv = win:Server("Wevorn", "http://www.roblox.com/asset/?id=6031075938")
