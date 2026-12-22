@@ -367,6 +367,13 @@ pcall(function()
    end
 end)
 
+local discord 
+if not getgenv().Wevorn_LibCache then
+   discord = loadstring(game:HttpGet("https://raw.githubusercontent.com/vitns/AutoUgcsLimiteW/refs/heads/main/Discord"))()
+   getgenv().Wevorn_LibCache = discord 
+else
+   discord = getgenv().Wevorn_LibCache
+end
 
 local win = discord:Window("Wevorn v1.9.6 [ScriptHub v11] [Last Update: 01.10.2026] [Day | Month | Year]")
 local serv = win:Server("Wevorn", "http://www.roblox.com/asset/?id=6031075938")
@@ -403,7 +410,7 @@ if SettingsWevorn["Home"] then
    Home:Label("Check out the other Discord channels to see our available tools")
 
    Home:Button("Copy Script Wevorn",function()
-      setclipboard('loadstring(Game:HttpGet("https://raw.githubusercontent.com/vitns/AutoUgcsLimiteW/refs/heads/main/Wizard2"))()')
+      setclipboard('loadstring(Game:HttpGet("https://raw.githubusercontent.com/vitns/AutoUgcsLimiteW/refs/heads/main/Vitns312"))()')
    end)
 
    Home:Button("Copy Script Wevorn and Settings",function()
@@ -429,7 +436,7 @@ if SettingsWevorn["Home"] then
    ["Purchase Signals"] = true,
    ["Game Scripts"] = true
  }
- loadstring(Game:HttpGet("https://raw.githubusercontent.com/vitns/AutoUgcsLimiteW/refs/heads/main/Wizard2"))()]])
+ loadstring(Game:HttpGet("https://raw.githubusercontent.com/vitns/AutoUgcsLimiteW/refs/heads/main/Vitns312"))()]])
     end)
     
     Home:Button("Copy Script Wevorn and Pro Settings",function()
@@ -460,7 +467,7 @@ if SettingsWevorn["Home"] then
 	["Game Passes"] = "https://apis.roblox.com/game-passes/v1/universes/"..game.GameId.."/game-passes?passView=Full&pageSize=100",
 	["Dev Products"] = "https://apis.roblox.com/developer-products/v2/universes/"..game.GameId.."/developerproducts?limit=30000"
  }
- loadstring(Game:HttpGet("https://raw.githubusercontent.com/vitns/AutoUgcsLimiteW/refs/heads/main/Wizard2"))()]])
+ loadstring(Game:HttpGet("https://raw.githubusercontent.com/vitns/AutoUgcsLimiteW/refs/heads/main/Vitns312"))()]])
     end)
     
     Home:Toggle("Anti Kick (Client)", false, function(state)
@@ -540,7 +547,7 @@ if SettingsWevorn["Home"] then
        getgenv().Wevorn_LoadScriptAfterTeleport = state
        if getgenv().Wevorn_LoadScriptAfterTeleport then
           T_C = Players.LocalPlayer.OnTeleport:Connect(function()
-             queueonteleport('loadstring(Game:HttpGet("https://raw.githubusercontent.com/vitns/AutoUgcsLimiteW/refs/heads/main/Wizard2"))()')
+             queueonteleport('loadstring(Game:HttpGet("https://raw.githubusercontent.com/vitns/AutoUgcsLimiteW/refs/heads/main/Vitns312"))()')
           end)
        else
           T_C:Disconnect()
@@ -591,6 +598,14 @@ if SettingsWevorn["Scripts"] then
       end
    end)
 
+   Scripts:Button("Dex explorer ++",function()
+      if not getgenv().Wevorn_CopyScriptToggle then
+         loadstring(game:HttpGet("https://github.com/AZYsGithub/DexPlusPlus/releases/latest/download/out.lua"))()
+      else
+         setclipboard('loadstring(game:HttpGet("https://github.com/AZYsGithub/DexPlusPlus/releases/latest/download/out.lua"))()')
+      end
+   end)
+   
    Scripts:Button("Dex explorer RE",function()
       if not getgenv().Wevorn_CopyScriptToggle then
          loadstring(game:HttpGet("https://github.com/Tesker-103/DexRecontinued/releases/latest/download/out.lua"))()
@@ -699,7 +714,7 @@ if SettingsWevorn["Scripts"] then
    end)
 
    Scripts:Seperator()
-   Scripts:Label("Scripts by Vitns")
+   Scripts:Label("Scripts by Games1799")
 
    Scripts:Button("JustScript",function()
       if not getgenv().Wevorn_CopyScriptToggle then
@@ -711,13 +726,20 @@ if SettingsWevorn["Scripts"] then
 
    Scripts:Button("RemoteBrowser",function()
       if not getgenv().Wevorn_CopyScriptToggle then
-         loadstring(game:HttpGet("https://raw.githubusercontent.com/vitns/AutoUgcsLimiteW/refs/heads/main/RemoteBro"))()
+         loadstring(game:HttpGet("https://raw.githubusercontent.com/Games1799/Scripts/refs/heads/main/RemoteBrowser"))()
       else
-         setclipboard('loadstring(game:HttpGet("https://raw.githubusercontent.com/vitns/AutoUgcsLimiteW/refs/heads/main/RemoteBro"))()')
+         setclipboard('loadstring(game:HttpGet("https://raw.githubusercontent.com/Games1799/Scripts/refs/heads/main/RemoteBrowser"))()')
       end
    end)
 
-  
+   Scripts:Button("RemoteBrowser V3 (Beta)",function()
+      if not getgenv().Wevorn_CopyScriptToggle then
+         loadstring(game:HttpGet("https://raw.githubusercontent.com/Games1799/Scripts/refs/heads/main/RemoteBrowserV3_Beta"))()
+      else
+         setclipboard('loadstring(game:HttpGet("https://raw.githubusercontent.com/Games1799/Scripts/refs/heads/main/RemoteBrowserV3_Beta"))()')
+      end
+   end)
+   
    Scripts:Seperator() 
    
    Scripts:Button("Original Just A Script [Working In 2026]", function()
