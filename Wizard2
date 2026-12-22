@@ -467,7 +467,7 @@ if SettingsWevorn["Home"] then
 	["Game Passes"] = "https://apis.roblox.com/game-passes/v1/universes/"..game.GameId.."/game-passes?passView=Full&pageSize=100",
 	["Dev Products"] = "https://apis.roblox.com/developer-products/v2/universes/"..game.GameId.."/developerproducts?limit=30000"
  }
- loadstring(Game:HttpGet("https://raw.githubusercontent.com/vitns/AutoUgcsLimiteW/refs/heads/main/Vitns312"))()]])
+ loadstring(Game:HttpGet("https://raw.githubusercontent.com/vitns/AutoUgcsLimiteW/refs/heads/main/Wizard2"))()]])
     end)
     
     Home:Toggle("Anti Kick (Client)", false, function(state)
@@ -714,7 +714,7 @@ if SettingsWevorn["Scripts"] then
    end)
 
    Scripts:Seperator()
-   Scripts:Label("Scripts by Games1799")
+   Scripts:Label("Scripts by Vitns")
 
    Scripts:Button("JustScript",function()
       if not getgenv().Wevorn_CopyScriptToggle then
