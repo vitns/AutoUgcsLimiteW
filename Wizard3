@@ -1,6 +1,3 @@
--- This ui libs based on free and open source ui libs with a customize by me and by good friend(no s because there only 1)
--- Либу Взял У Нолиманома (она не моя)
-
 local UserInputService = game:GetService("UserInputService")
 local TweenService = game:GetService("TweenService")
 local RunService = game:GetService("RunService")
